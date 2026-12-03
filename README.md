@@ -9,9 +9,8 @@ Question about your computer? Got guildies who can help?
 GuildRig is a quick and easy hardware-sharing utility for Discord communities. It is independently hosted and requires no server setup or credentials from Discord administrators.
 
 ## For server administrators
-
-[Install GuildRig](https://discord.com/oauth2/authorize?client_id=1577916298262741033&permissions=19456&scope=bot%20applications.commands&integration_type=0). 
-ADMINS: Click the link to install GuildRig to your server. 
+ADMINS: 
+Click to install GuildRig to your server:  [Install GuildRig](https://discord.com/oauth2/authorize?client_id=1577916298262741033&permissions=19456&scope=bot%20applications.commands&integration_type=0)
 
 Control command access by role and channel in Server Settings > Integrations > GuildRig. The bot requests View Channel, Send Messages and Embed Links; Administrator is not required. Members need permission to view and send messages, and to attach files when submitting reports. Commands work in regular server text channels, not DMs or threads.
 
