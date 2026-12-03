@@ -14,7 +14,7 @@ Click to install GuildRig to your server:  [Install GuildRig](https://discord.co
 
 Control command access by role and channel in Server Settings > Integrations > GuildRig. The bot requests View Channel, Send Messages and Embed Links; Administrator is not required. Members need permission to view and send messages, and to attach files when submitting reports. Commands work in regular server text channels, not DMs or threads.
 
-## For members (Windows 10/11 x64)
+## For members (Windows 10/11 x64) - See demo above
 
 1. Enter `/guildrig-setup` to start
 2. It will display a button to download a mini-utility — GuildRig.exe (v1.1.2) — and verify its published SHA-256 checksum. The executable is unsigned, so you'll see a Smart Screen warning; click "Run anyway." 
