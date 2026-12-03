@@ -6,8 +6,8 @@
 
 GuildRig is an independent, voluntary PC hardware-sharing utility for Discord communities. This Privacy Policy explains how GuildRig handles information. It applies to the official GuildRig Windows report generator and Discord bot, version 1.0.
 
-**Operator:** [INSERT OPERATOR NAME]  
-**Privacy and support contact:** [INSERT MONITORED SUPPORT EMAIL OR ACCESSIBLE DISCORD SUPPORT LINK]
+**Operator:** capslock303  
+**Privacy and support contact:** capslocking303@gmail.com
 
 ## 1. Information GuildRig processes
 

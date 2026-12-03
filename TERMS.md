@@ -6,8 +6,8 @@
 
 These Terms govern use of the official GuildRig Windows hardware report generator and Discord bot (collectively, "GuildRig"). By choosing to use GuildRig after receiving notice of these Terms, you agree to them. If you do not agree, do not use GuildRig.
 
-**Operator:** [INSERT OPERATOR NAME]  
-**Support and abuse-reporting contact:** [INSERT MONITORED SUPPORT EMAIL OR ACCESSIBLE DISCORD SUPPORT LINK]
+**Operator:** capslock303  
+**Privacy and support contact:** capslocking303@gmail.com
 
 ## 1. Service and eligibility
 
