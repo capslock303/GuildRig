@@ -1,17 +1,17 @@
 # GuildRig — Terms of Service
 
-**Version:** 1.0  
+**Version:** 1.1  
 **Last updated:** December 2, 2026  
 **Effective:** Upon publication
 
 These Terms govern use of the official GuildRig Windows hardware report generator and Discord bot (collectively, "GuildRig"). By choosing to use GuildRig after receiving notice of these Terms, you agree to them. If you do not agree, do not use GuildRig.
 
 **Operator:** capslock303  
-**Privacy and support contact:** capslocking303@gmail.com
+**Support and abuse-reporting contact:** capslocking303@gmail.com
 
 ## 1. Service and eligibility
 
-GuildRig is an independent utility that enables members of Discord communities to voluntarily generate and share standardized PC hardware summaries. Version 1.0 provides a local Windows PowerShell report generator and a Discord slash command that validates and publishes submitted reports.
+GuildRig is an independent utility that enables members of Discord communities to voluntarily generate and share standardized PC hardware summaries. Version 1.1 provides a standalone Windows executable that invokes the built-in PowerShell collector, an optional PowerShell script, a `/guildrig-setup` download command, and a `/guildrig` command that validates and publishes submitted reports.
 
 You must be at least 13 years old, meet Discord's minimum age requirements in your jurisdiction, and be legally permitted to use the service. If you are a minor, obtain parental or guardian permission where required. Your use must comply with applicable law, [Discord's Terms of Service](https://discord.com/terms), [Community Guidelines](https://discord.com/guidelines), and applicable server rules.
 
@@ -38,7 +38,7 @@ The operator may reject submissions, restrict access, suspend the bot, or remove
 
 ## 4. Local software and report accuracy
 
-GuildRig's report generator is supplied as a human-readable PowerShell script. Obtain it through a trusted distribution channel, review it before execution, and follow your computer's applicable security and administrative requirements. Do not disable security controls merely to run GuildRig.
+GuildRig's report generator is supplied as an unsigned Windows executable and an optional human-readable PowerShell script. The executable invokes the built-in Windows PowerShell collector locally and asks for permission in a single prompt before scanning and saving. Obtain the collector through the official distribution channel, verify the published checksum, and follow your computer's applicable security and administrative requirements. Do not disable security controls merely to run GuildRig.
 
 Hardware information is obtained from Windows and may be incomplete, unavailable or inaccurate because of firmware, drivers, display scaling, operating system configuration or user edits. GuildRig validates report structure; it does not authenticate the actual hardware installed in a user's computer. Reports are not certified benchmarks, proof of ownership, or guarantees of compatibility or performance.
 

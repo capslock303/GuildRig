@@ -1,10 +1,10 @@
 # GuildRig — Privacy Policy
 
-**Version:** 1.0  
+**Version:** 1.1  
 **Last updated:** December 2, 2026  
 **Effective:** Upon publication
 
-GuildRig is an independent, voluntary PC hardware-sharing utility for Discord communities. This Privacy Policy explains how GuildRig handles information. It applies to the official GuildRig Windows report generator and Discord bot, version 1.0.
+GuildRig is an independent, voluntary PC hardware-sharing utility for Discord communities. This Privacy Policy explains how GuildRig handles information. It applies to the official GuildRig Windows report generator and Discord bot, version 1.1.
 
 **Operator:** capslock303  
 **Privacy and support contact:** capslocking303@gmail.com
@@ -13,7 +13,7 @@ GuildRig is an independent, voluntary PC hardware-sharing utility for Discord co
 
 ### Local hardware report
 
-When you choose to run `GuildRig.ps1`, the script queries Windows hardware information and creates a text file named `GuildRig.txt` on your Desktop. The report contains five hardware fields:
+When you choose to scan your PC using `GuildRig.exe`, the application invokes the built-in Windows PowerShell hardware collector locally. It creates `GuildRig.txt` on your Desktop after you approve the local scan and file creation in a single prompt. The application confirms successful saving; you can open the file to review it before submitting it to Discord. The original `GuildRig.ps1` script remains an optional alternative that creates the same report when run. The report contains five hardware fields:
 
 - Motherboard manufacturer and model;
 - Processor model;
@@ -21,7 +21,7 @@ When you choose to run `GuildRig.ps1`, the script queries Windows hardware infor
 - Graphics adapter model or models; and
 - Reported display resolution.
 
-The script does not include network functions or automatically transmit the report. It does not intentionally include account credentials, usernames, IP addresses, hardware serial numbers, or personal file contents in the generated report. Hardware specifications may nevertheless help distinguish a computer or become associated with an identifiable person when shared with a Discord profile.
+Neither local collector includes network functions or automatically transmits the report. The Discord `/guildrig-setup` command provides a download link hosted on GitHub, which independently processes download requests under its own privacy policy. It does not intentionally include account credentials, usernames, IP addresses, hardware serial numbers, or personal file contents in the generated report. Hardware specifications may nevertheless help distinguish a computer or become associated with an identifiable person when shared with a Discord profile.
 
 ### Discord interaction data
 
@@ -45,7 +45,7 @@ The operator and authorized hosting or support providers, if used, may process i
 
 ## 4. Storage and retention
 
-The version 1.0 bot processes report contents in memory. Its application code does not save original attachments, maintain a hardware-profile database, or create a persistent report archive. The bot's library may temporarily cache operational metadata. GuildRig retains information under its control only for as long as needed to provide the service, resolve legitimate support or security matters, or comply with law.
+The version 1.1 bot processes report contents in memory. Its application code does not save original attachments, maintain a hardware-profile database, or create a persistent report archive. The bot's library may temporarily cache operational metadata. GuildRig retains information under its control only for as long as needed to provide the service, resolve legitimate support or security matters, or comply with law.
 
 The local `GuildRig.txt` file remains on your computer until overwritten or deleted; if your Desktop is synchronized with a cloud-storage service, that service may separately handle the file. GuildRig cannot delete that local copy remotely.
 
