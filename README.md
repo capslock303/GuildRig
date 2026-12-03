@@ -1,5 +1,9 @@
 # GuildRig
 
+<p align="center">
+  <img src="GuildRig-Demo.gif" width="960" alt="GuildRig Demonstration">
+</p>
+
 GuildRig is a voluntary PC hardware-sharing utility for Discord communities. It is independently hosted and requires no server setup or credentials from Discord administrators.
 
 ## For server administrators
