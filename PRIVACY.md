@@ -1,10 +1,10 @@
 # GuildRig — Privacy Policy
 
-**Version:** 1.1  
+**Version:** 1.2  
 **Last updated:** December 2, 2026  
 **Effective:** Upon publication
 
-GuildRig is an independent, voluntary PC hardware-sharing utility for Discord communities. This Privacy Policy explains how GuildRig handles information. It applies to the official GuildRig Windows report generator and Discord bot, version 1.1.
+GuildRig is an independent, voluntary PC hardware-sharing utility for Discord communities. This Privacy Policy explains how GuildRig handles information. It applies to the official GuildRig Windows report generator (version 1.1.2) and Discord backend (version 1.2).
 
 **Operator:** capslock303  
 **Privacy and support contact:** capslocking303@gmail.com
@@ -25,7 +25,7 @@ Neither local collector includes network functions or automatically transmits th
 
 ### Discord interaction data
 
-If you submit a report through `/guildrig`, Discord receives the attachment and provides GuildRig with the interaction data needed to process the command. GuildRig checks the attachment's filename and size, reads eligible attachments into memory, validates their contents, and processes your Discord display name and server and channel identifiers to publish the summary in the appropriate channel. Discord's API and the bot's client library also provide ordinary connection, account, message and server metadata necessary for bot operation, including transient client state. GuildRig does not use this data to monitor conversations or build user profiles.
+If you submit a report through `/guildrig`, Discord receives the attachment and provides GuildRig with the interaction data needed to process the command. GuildRig checks the attachment's filename and size, reads eligible attachments into memory, validates their contents, and processes your Discord display name and server and channel identifiers to publish the summary in the appropriate channel. The cloud backend receives signed Discord interaction requests containing the metadata needed to process commands and uses Discord's API to post the summary and return a private response. Cloudflare Workers hosts the backend and processes interaction requests, report contents in memory and ordinary network and operational metadata as a service provider. The local backup backend may also temporarily cache operational metadata. GuildRig does not use this data to monitor conversations or build user profiles.
 
 ## 2. Purpose and voluntary participation
 
@@ -33,7 +33,7 @@ GuildRig processes information to generate, validate and publish hardware summar
 
 You may inspect, edit or delete your local report before submission. Participation is optional. You may decline to run the generator, decline to upload a report, or stop using GuildRig at any time. Do not submit confidential or personal information in a hardware field or upload a full system diagnostic report.
 
-Where applicable privacy law requires a legal basis, GuildRig processes voluntary submissions to provide the requested service and relies on consent where required. Necessary security, support and legal-compliance processing may rely on another lawful basis as applicable.
+Cloudflare processes service data under its applicable [privacy policy](https://www.cloudflare.com/privacypolicy/). Where applicable privacy law requires a legal basis, GuildRig processes voluntary submissions to provide the requested service and relies on consent where required. Necessary security, support and legal-compliance processing may rely on another lawful basis as applicable.
 
 ## 3. Publication and disclosure
 
@@ -45,7 +45,7 @@ The operator and authorized hosting or support providers, if used, may process i
 
 ## 4. Storage and retention
 
-The version 1.1 bot processes report contents in memory. Its application code does not save original attachments, maintain a hardware-profile database, or create a persistent report archive. The bot's library may temporarily cache operational metadata. GuildRig retains information under its control only for as long as needed to provide the service, resolve legitimate support or security matters, or comply with law.
+The version 1.2 cloud backend processes report contents in memory. Its application code does not save original attachments, maintain a hardware-profile database, or create a persistent report archive, and does not intentionally log report contents or interaction tokens. Cloudflare may independently retain operational and security metadata under its applicable service terms and privacy policy. The local backup backend may temporarily cache operational metadata. GuildRig retains information under its control only for as long as needed to provide the service, resolve legitimate support or security matters, or comply with law.
 
 The local `GuildRig.txt` file remains on your computer until overwritten or deleted; if your Desktop is synchronized with a cloud-storage service, that service may separately handle the file. GuildRig cannot delete that local copy remotely.
 

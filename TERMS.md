@@ -1,6 +1,6 @@
 # GuildRig — Terms of Service
 
-**Version:** 1.1  
+**Version:** 1.2  
 **Last updated:** December 2, 2026  
 **Effective:** Upon publication
 
@@ -11,7 +11,7 @@ These Terms govern use of the official GuildRig Windows hardware report generato
 
 ## 1. Service and eligibility
 
-GuildRig is an independent utility that enables members of Discord communities to voluntarily generate and share standardized PC hardware summaries. Version 1.1 provides a standalone Windows executable that invokes the built-in PowerShell collector, an optional PowerShell script, a `/guildrig-setup` download command, and a `/guildrig` command that validates and publishes submitted reports.
+GuildRig is an independent utility that enables members of Discord communities to voluntarily generate and share standardized PC hardware summaries. GuildRig provides a standalone Windows executable that invokes the built-in PowerShell collector, an optional PowerShell script, a `/guildrig-setup` download command, and a `/guildrig` command that validates and publishes submitted reports.
 
 You must be at least 13 years old, meet Discord's minimum age requirements in your jurisdiction, and be legally permitted to use the service. If you are a minor, obtain parental or guardian permission where required. Your use must comply with applicable law, [Discord's Terms of Service](https://discord.com/terms), [Community Guidelines](https://discord.com/guidelines), and applicable server rules.
 
@@ -48,7 +48,7 @@ The [GuildRig Privacy Policy](PRIVACY.md) describes information processed by the
 
 ## 6. Availability and changes
 
-GuildRig depends on Discord, Windows, network connectivity and the availability of the bot's host. The operator may update, modify, suspend or discontinue the service. Continuous availability, uninterrupted access and compatibility with future versions of third-party software are not guaranteed.
+GuildRig depends on Discord, Windows, network connectivity and the availability of Cloudflare Workers or the operator's backup host. The operator may update, modify, suspend or discontinue the service. Continuous availability, uninterrupted access and compatibility with future versions of third-party software are not guaranteed.
 
 Material changes to these Terms will be communicated through the application or its designated support location before taking effect, where required. Continued use after the effective date constitutes acceptance to the extent permitted by law; separate acceptance will be obtained where required.
 
