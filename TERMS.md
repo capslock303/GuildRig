@@ -1,7 +1,7 @@
 # GuildRig — Terms of Service
 
-**Version:** 1.2  
-**Last updated:** December 2, 2026  
+**Version:** 1.3  
+**Last updated:** December 3, 2026  
 **Effective:** Upon publication
 
 These Terms govern use of the official GuildRig Windows hardware report generator and Discord bot (collectively, "GuildRig"). By choosing to use GuildRig after receiving notice of these Terms, you agree to them. If you do not agree, do not use GuildRig.
@@ -60,7 +60,7 @@ To the maximum extent permitted by law, the operator is not liable for indirect,
 
 ## 8. Termination, severability and contact
 
-You may stop using GuildRig at any time. Server administrators may remove the bot from their servers. Termination does not automatically delete previously published Discord messages; deletion requests may be submitted under the Privacy Policy.
+You may stop using GuildRig at any time. Server administrators may independently install or remove the bot and configure channel, role and command permissions through Discord. GuildRig operates in ordinary server text channels only, subject to applicable permissions. Termination does not automatically delete previously published Discord messages; deletion requests may be submitted under the Privacy Policy.
 
 If a provision is held unenforceable, the remaining provisions continue to apply to the extent permitted by law.
 

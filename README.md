@@ -1,12 +1,20 @@
-# GuildRig Cloud v1.2.0 — test deployment
+# GuildRig
 
-The existing Windows collector v1.1.2 and GitHub release remain unchanged. This is a replacement HTTP backend for the already registered test-guild commands, not a new Discord application. Keep the Python installation as a rollback option.
+GuildRig is a voluntary PC hardware-sharing utility for Discord communities. It is independently hosted and requires no server setup or credentials from Discord administrators.
 
-1. Create a free Cloudflare Worker named `guildrig`. Replace its starter JavaScript with the complete `worker.js` and deploy. No dependencies or Git integration are required. Open the root URL and check for `{"service":"GuildRig","version":"1.2.0"}`.
-2. In Worker Settings > Variables and Secrets, set the following **text** variables: `DISCORD_APPLICATION_ID=1577916298262741033`, `GUILDRIG_GUILD_ID=1577923318588252281`, `GUILDRIG_CHANNEL_ID=1577923422476836985`, `DISCORD_PUBLIC_KEY` (copy from Discord General Information). Set `DISCORD_BOT_TOKEN` as a **Secret**, using the current bot token. Never publish it. Deploy the variables. Disable optional Worker logs, tracing and payload capture for this test.
-3. Review the revised PRIVACY.md and TERMS.md; publish these at the existing public GitHub paths before sending real user reports through the cloud backend. Do not upload this entire package publicly.
-4. Stop local bot with Ctrl+C. In Discord Developer Portal > General Information set Interactions Endpoint URL to your actual Worker URL with `/interactions` appended. Save. The Worker verifies Ed25519 signatures and answers Discord PINGs.
-5. Test `/guildrig-setup`, `/guildrig` with a valid collector report, an invalid five-field report, a wrong filename, and a command in #general. Test with the PC off from another authorized device if available. Do not deploy to other guilds until live tests pass.
-6. Rollback: clear the Interactions Endpoint URL and save, then restart the existing Start-GuildRig.ps1. Do not run two handlers deliberately. Keep bot private and privileged intents off. If token was reset, local DPAPI stored credential must be replaced before rollback.
+## For server administrators
 
-Local tests (Node.js 22): `node --experimental-default-type=module --test test.mjs`. These use generated signing keys and mocked Discord/CDN API calls. No live Cloudflare or Discord deployment has been performed. Free-tier CPU performance and exact dashboard labels need live validation. This backend deliberately fails closed outside the configured single test guild and channel. No database is used. Discord message nonce reduces duplicate publication over Discord's short deduplication window; there is no durable replay ledger.
+[Install GuildRig](https://discord.com/oauth2/authorize?client_id=1577916298262741033&permissions=19456&scope=bot%20applications.commands&integration_type=0) once self-service installation is enabled. You need Discord's permission to manage the server. Control command access by role and channel in Server Settings > Integrations > GuildRig. The bot requests View Channel, Send Messages and Embed Links; Administrator is not required. Members need permission to view and send messages, and to attach files when submitting reports. Commands work in regular server text channels, not DMs or threads.
+
+## For members (Windows 10/11 x64)
+
+1. Enter `/guildrig-setup` in an authorized server text channel.
+2. Download the official GuildRig.exe (v1.1.2) and verify its published SHA-256 checksum. The executable is unsigned; follow your device security policy and do not disable security controls.
+3. Run it and approve the local scan. GuildRig.txt is saved to your Desktop; open and review it before sharing. Rename or remove an existing report before generating another.
+4. Enter `/guildrig` and attach GuildRig.txt. Submission publishes the five hardware fields and your Discord display name in the invoking channel.
+
+No automatic uploads, telemetry or remote execution are included in the collector. Reports are validated for structure, not hardware authenticity. The Discord backend is hosted on Cloudflare Workers. GuildRig does not maintain a hardware-profile database.
+
+[Collector release and source](https://github.com/capslock303/GuildRig/releases/tag/v1.1.2) | [Privacy Policy](PRIVACY.md) | [Terms of Service](TERMS.md)
+
+Support and privacy inquiries: capslocking303@gmail.com.
